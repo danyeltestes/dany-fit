@@ -1,22 +1,23 @@
-# Dany Fit 2.0
+# Dany Fit 3.0
 
 [Abrir aplicativo](https://danyeltestes.github.io/dany-fit/)
 
-Aplicativo web de acompanhamento de treinos. Para instalar no Android, abra o link no Chrome e use Adicionar à tela inicial. A primeira abertura exige internet.
+No Android, abra no Chrome e escolha Adicionar à tela inicial. Para atualizar uma instalação, abra com internet e aguarde o download. Feche e reabra. Confira a versão em Perfil no canto superior direito.
 
-A publicação usa a raiz da branch main. Mantenha a estrutura dos arquivos e da pasta img. Não inclua backups pessoais ou chaves privadas neste repositório.
+## Novidades
 
+- Cada conta Google verificada pode sincronizar o próprio histórico. Entre com a mesma conta nos dois celulares.
+- Em um treino ou na tela Encerrar, toque em Adicionar cardio. Escolha esteira, elíptico, bicicleta, escada ou caminhada. A pausa do cardio congela apenas o trecho atual. A pausa geral congela os dois tempos. O total já inclui o cardio.
+- Em Evolução, escolha um indicador e alterne entre linha, barras ou área. Toque no gráfico para consultar um registro.
+- Em Rotina, selecione um dia e abra o treino que deseja remover. Confira horário, local e duração antes de confirmar. Depois de três segundos o botão fica disponível. A exclusão exige um toque de confirmação.
+- A barra flutuante reúne Início, Treinos, Evolução e Rotina.
 
-## Versão 2
+## Sincronização e privacidade
 
-Em **Rotina**, toque em um dia para consultar treinos, séries concluídas, duração, creatina e medidas. Em **Perfil**, cadastre academias. Ao iniciar um treino, escolha o local para recuperar as cargas daquele equipamento. Em **Evolução**, selecione a academia do gráfico de carga ou associe um treino antigo ao local correto.
+1. Use aparelhos de confiança. Guarde uma cópia do histórico em Perfil, Backup e privacidade.
+2. Entre com Google. Aguarde Sincronizado. Para recuperar sessões locais anteriores ao login, use Juntar dados locais em cada celular onde a opção aparecer. Só importe dados que pertencem à sua conta.
+3. Use Testar gravação e leitura para verificar o acesso. Aguarde o envio antes de alternar de aparelho. Evite editar a mesma sessão simultaneamente.
+4. A exclusão de registros sincronizados se propaga aos outros aparelhos. O backup JSON inclui os registros do perfil aberto. Fotos e PIN permanecem locais. Fotos anteriores à versão 3 ficam no modo local.
+5. O aplicativo público inclui as fichas de exercícios. Os registros da conta usam o caminho privado de cada usuário no Firestore. Nunca publique backups pessoais ou credenciais neste repositório.
 
-## Usar dois aparelhos
-
-1. Abra o app instalado com internet. Feche e reabra até aparecer 2.0. Preserve os dados do navegador.
-2. Antes de entrar, exporte o backup local de cada aparelho. Guarde os arquivos em local privado.
-3. No primeiro aparelho, entre em Perfil com a conta Google autorizada. Aguarde a conexão, toque em Juntar dados locais se disponível e confira o calendário.
-4. Repita no segundo aparelho com a mesma conta. A cópia preserva registros já existentes na nuvem, inclusive a dose de um dia repetido. Confira o horário e edite a dose se necessário.
-5. Use Testar gravação e leitura para confirmar o acesso ao servidor. Espere o envio antes de trocar de aparelho. Evite editar a mesma sessão simultaneamente.
-
-Fotos e PIN ficam no aparelho. O backup JSON inclui os registros do perfil aberto e não inclui fotos. A exclusão de dados na conta também se propaga aos demais dispositivos. Mantenha cópias periódicas.
+A publicação usa a raiz da branch main. Mantenha a estrutura dos arquivos e da pasta img.
