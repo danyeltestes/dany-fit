@@ -1,10 +1,22 @@
-# Dany Fit 3.0
+# Dany Fit 4.0
 
 [Abrir aplicativo](https://danyeltestes.github.io/dany-fit/)
 
-No Android, abra no Chrome e escolha Adicionar à tela inicial. Para atualizar uma instalação, abra com internet e aguarde o download. Feche e reabra. Confira a versão em Perfil no canto superior direito.
+No Chrome do Android, abra o link e use Adicionar à tela inicial. Para atualizar, abra com internet, espere o download, feche e reabra. Confira a versão em Perfil.
 
-## Novidades
+## Uma conta em vários aparelhos
+
+1. Use a mesma conta Google verificada nos dispositivos. No canto superior direito, abra Perfil e confira o e-mail e os seis últimos caracteres do identificador da conta.
+2. Com internet, aguarde Sincronizado e compare a revisão. Ao voltar ao aplicativo ele consulta o servidor. Se precisar, toque em Sincronizar agora.
+3. O treino em andamento e a conclusão são compartilhados. O encerramento e o registro final são gravados juntos. Aguarde a confirmação antes de trocar de celular. Se dois aparelhos alterarem o mesmo registro ao mesmo tempo, o app preserva a primeira alteração confirmada e avisa sobre o conflito.
+4. Sem internet, as mudanças aguardam conexão. Registros criados sem login pertencem ao modo local. Fotos e PIN permanecem locais.
+5. Em Rotina, toque em um dia ou escolha Registrar creatina em outra data. Selecione uma data até hoje, informe a quantidade e, se souber, o horário. Há uma dose por dia.
+
+## Limpar dados
+
+Em Perfil, confira a conta e exporte um backup caso deseje guardá-lo em local seguro. Limpar todos os dados exige quatro confirmações, digitação de APAGAR e uma espera mínima de dez segundos. A limpeza da conta conectada exige internet, remove os registros do Firestore e invalida cópias e alterações pendentes anteriores ao reinício. Permanece um marcador técnico para impedir que os registros voltem. Outros aparelhos recebem o reinício ao reconectar com a versão atualizada. Fotos locais, PIN, backups externos e login Google ficam preservados. No modo local, o botão afeta apenas o histórico local deste navegador.
+
+## Treinos e evolução
 
 - Cada conta Google verificada pode sincronizar o próprio histórico. Entre com a mesma conta nos dois celulares.
 - Em um treino ou na tela Encerrar, toque em Adicionar cardio. Escolha esteira, elíptico, bicicleta, escada ou caminhada. A pausa do cardio congela apenas o trecho atual. A pausa geral congela os dois tempos. O total já inclui o cardio.
@@ -12,12 +24,5 @@ No Android, abra no Chrome e escolha Adicionar à tela inicial. Para atualizar u
 - Em Rotina, selecione um dia e abra o treino que deseja remover. Confira horário, local e duração antes de confirmar. Depois de três segundos o botão fica disponível. A exclusão exige um toque de confirmação.
 - A barra flutuante reúne Início, Treinos, Evolução e Rotina.
 
-## Sincronização e privacidade
 
-1. Use aparelhos de confiança. Guarde uma cópia do histórico em Perfil, Backup e privacidade.
-2. Entre com Google. Aguarde Sincronizado. Para recuperar sessões locais anteriores ao login, use Juntar dados locais em cada celular onde a opção aparecer. Só importe dados que pertencem à sua conta.
-3. Use Testar gravação e leitura para verificar o acesso. Aguarde o envio antes de alternar de aparelho. Evite editar a mesma sessão simultaneamente.
-4. A exclusão de registros sincronizados se propaga aos outros aparelhos. O backup JSON inclui os registros do perfil aberto. Fotos e PIN permanecem locais. Fotos anteriores à versão 3 ficam no modo local.
-5. O aplicativo público inclui as fichas de exercícios. Os registros da conta usam o caminho privado de cada usuário no Firestore. Nunca publique backups pessoais ou credenciais neste repositório.
-
-A publicação usa a raiz da branch main. Mantenha a estrutura dos arquivos e da pasta img.
+A publicação usa a raiz da branch main. Mantenha a estrutura de arquivos e a pasta img. Não publique backups pessoais ou credenciais.
