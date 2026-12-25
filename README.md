@@ -1,4 +1,4 @@
-# Dany Fit 4.0
+# Dany Fit 5.0
 
 [Abrir aplicativo](https://danyeltestes.github.io/dany-fit/)
 
@@ -10,7 +10,13 @@ No Chrome do Android, abra o link e use Adicionar à tela inicial. Para atualiza
 2. Com internet, aguarde Sincronizado e compare a revisão. Ao voltar ao aplicativo ele consulta o servidor. Se precisar, toque em Sincronizar agora.
 3. O treino em andamento e a conclusão são compartilhados. O encerramento e o registro final são gravados juntos. Aguarde a confirmação antes de trocar de celular. Se dois aparelhos alterarem o mesmo registro ao mesmo tempo, o app preserva a primeira alteração confirmada e avisa sobre o conflito.
 4. Sem internet, as mudanças aguardam conexão. Registros criados sem login pertencem ao modo local. Fotos e PIN permanecem locais.
-5. Em Rotina, toque em um dia ou escolha Registrar creatina em outra data. Selecione uma data até hoje, informe a quantidade e, se souber, o horário. Há uma dose por dia.
+5. Em Rotina, toque no dia desejado até hoje para registrar ou editar creatina, peso e medidas.
+
+## Durante o treino
+
+Toque em − ou + para ajustar uma repetição ou 1 kg. Para ajustar 5 kg, segure o botão de carga por meio segundo e solte. Você também pode digitar valores decimais.
+
+Pular as séries restantes preserva as concluídas. Use Sequência para voltar antes de encerrar. Veja as cargas de outras academias em Referências de outros locais.
 
 ## Limpar dados
 
